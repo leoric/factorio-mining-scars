@@ -1,0 +1,15 @@
+---------------------------------------------------------------------------------------------------
+Version: 2.0.0
+Date: 2024-10-20
+  Changes:
+    - Added support for Space Age
+---------------------------------------------------------------------------------------------------
+Version: 1.0.1
+Date: 2023-04-20
+  Changes:
+    - Scarred terrain will remove some decoratives.
+---------------------------------------------------------------------------------------------------
+Version: 1.0.0
+Date: 2023-04-20
+  Features:
+    - Depleting resources causes significant visual effects on the map.

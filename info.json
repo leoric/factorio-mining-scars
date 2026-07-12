@@ -1,0 +1,11 @@
+{
+  "name": "MiningScars",
+  "version": "2.0.0",
+  "title": "Mining Scars",
+  "author": "Mylon",
+  "contact": "https://forums.factorio.com/viewtopic.php?f=95&t=38757",
+  "homepage": "https://www.patreon.com/mylon",
+  "description": "Depleting ore patches causes significant scarring of the map.",
+  "factorio_version": "2.0",
+  "dependencies": ["base", "?alien-biomes"]
+}
